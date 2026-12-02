@@ -3,9 +3,9 @@
   "responseCode": 200,
   "message": "Success",
   "appUpdate": {
-    "versionCode": 3,
-    "appVersion": "1.0.2",
-    "minVersionCode": 3,
+    "versionCode": 4,
+    "appVersion": "1.0.3",
+    "minVersionCode": 4,
     "forceUpdate": true,
     "updateTitle": "🚀 New Update Available!",
     "updateMessage": "A brand new version of Bridge Builder is ready with new exciting levels, smoother physics, and bug fixes! Please update to continue.",
